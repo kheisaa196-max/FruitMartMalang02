@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fresh Fruit Premium Store — Buah Segar Langsung dari Petani</title>
+  <meta name="description" content="Beli buah segar premium berkualitas tinggi langsung dari petani lokal Indonesia. Same day delivery Malang Raya."/>
+  <meta name="keywords" content="buah segar, fresh fruit, buah premium, apel, mangga, jeruk, Malang"/>
+  <meta name="author" content="Fresh Fruit Premium Store"/>
+  <meta property="og:title" content="Fresh Fruit Premium Store"/>
+  <meta property="og:description" content="Buah segar premium langsung dari petani. Sehat, segar, dikirim ke rumah Anda."/>
+  <meta property="og:type" content="website"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-icon">🍓</span>
+      <span class="logo-text">FreshFruit <strong>Premium</strong></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"         class="nav-link active">Home</a>
+      <a href="#products"     class="nav-link">Products</a>
+      <a href="#about"        class="nav-link">About</a>
+      <a href="#contact"      class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn-nav-cta">Order Now</a>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home"     class="mob-item">🏠 Home</a>
+    <a href="#products" class="mob-item">🛒 Products</a>
+    <a href="#about"    class="mob-item">ℹ️ About</a>
+    <a href="#contact"  class="mob-item">📞 Contact</a>
+    <a href="#contact"  class="mob-cta">Order Now</a>
+  </div>
+</header>
+
+<!-- ═══ HERO ══════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-particles" aria-hidden="true">
+    <span class="p p1">🍎</span><span class="p p2">🍊</span>
+    <span class="p p3">🥭</span><span class="p p4">🍇</span>
+    <span class="p p5">🍓</span><span class="p p6">🍌</span>
+    <span class="p p7">🍉</span><span class="p p8">🍋</span>
+  </div>
+  <div class="hero-body">
+    <span class="hero-badge fade-up">🌿 100% Organic · Farm Direct · No Middlemen</span>
+    <h1 class="hero-title fade-up">
+      Fresh &amp; Premium Fruits<br>
+      <em>Direct from Farmers</em>
+    </h1>
+    <p class="hero-sub fade-up">Healthy, fresh, and delivered to your doorstep.<br>The finest fruits from Indonesia's best orchards.</p>
+    <div class="hero-stats fade-up">
+      <div class="stat"><b>50+</b><span>Varieties</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><b>2,500+</b><span>Customers</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><b>Same Day</b><span>Delivery</span></div>
+    </div>
+    <div class="hero-actions fade-up">
+      <a href="#products" class="btn-primary"><i class="fas fa-store"></i> Shop Now</a>
+      <a href="https://wa.me/6281227933596?text=Halo%20Fresh%20Fruit%20Premium!%20Saya%20mau%20order." target="_blank" rel="noopener" class="btn-wa-hero"><i class="fab fa-whatsapp"></i> WhatsApp Order</a>
+    </div>
+  </div>
+  <a href="#trust" class="hero-scroll-hint fade-up"><i class="fas fa-chevron-down"></i></a>
+</section>
+
+<!-- ═══ TRUST BAR ═════════════════════════════ -->
+<section class="trust-bar" id="trust">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-card reveal"><div class="tc-icon green"><i class="fas fa-seedling"></i></div><div><b>Farm to Table</b><p>No middlemen, better price</p></div></div>
+      <div class="trust-card reveal"><div class="tc-icon orange"><i class="fas fa-truck"></i></div><div><b>Same Day Delivery</b><p>Malang Raya coverage</p></div></div>
+      <div class="trust-card reveal"><div class="tc-icon green"><i class="fas fa-shield-halved"></i></div><div><b>Freshness Guaranteed</b><p>Full refund if not fresh</p></div></div>
+      <div class="trust-card reveal"><div class="tc-icon orange"><i class="fas fa-leaf"></i></div><div><b>100% Organic</b><p>Pesticide-free farming</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTS ══════════════════════════════ -->
+<section class="section products-section" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">🛒 Our Collection</span>
+      <h2>Fresh <em>Premium</em> Products</h2>
+      <p>Handpicked fruits from the best farms across Indonesia</p>
+    </div>
+
+    <div class="filter-bar reveal">
+      <div class="search-wrap">
+        <i class="fas fa-magnifying-glass s-icon"></i>
+        <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off"/>
+        <button id="clearBtn" style="display:none" class="clear-btn" aria-label="Clear"><i class="fas fa-xmark"></i></button>
+      </div>
+      <div class="cat-pills" id="catPills">
+        <button class="pill active" data-cat="all">All</button>
+        <button class="pill" data-cat="apel">🍎 Apel</button>
+        <button class="pill" data-cat="jeruk">🍊 Jeruk</button>
+        <button class="pill" data-cat="mangga">🥭 Mangga</button>
+        <button class="pill" data-cat="pisang">🍌 Pisang</button>
+        <button class="pill" data-cat="anggur">🍇 Anggur</button>
+        <button class="pill" data-cat="stroberi">🍓 Stroberi</button>
+        <button class="pill" data-cat="semangka">🍉 Semangka</button>
+        <button class="pill" data-cat="melon">🍈 Melon</button>
+        <button class="pill" data-cat="pepaya">🍑 Pepaya</button>
+      </div>
+    </div>
+
+    <p class="result-info" id="resultInfo"></p>
+
+    <!-- Skeleton -->
+    <div class="skeleton-grid" id="skeletonGrid">
+      <div class="skel-card"><div class="skel-img shimmer"></div><div class="skel-line s1 shimmer"></div><div class="skel-line s2 shimmer"></div><div class="skel-line s3 shimmer"></div></div>
+      <div class="skel-card"><div class="skel-img shimmer"></div><div class="skel-line s1 shimmer"></div><div class="skel-line s2 shimmer"></div><div class="skel-line s3 shimmer"></div></div>
+      <div class="skel-card"><div class="skel-img shimmer"></div><div class="skel-line s1 shimmer"></div><div class="skel-line s2 shimmer"></div><div class="skel-line s3 shimmer"></div></div>
+      <div class="skel-card"><div class="skel-img shimmer"></div><div class="skel-line s1 shimmer"></div><div class="skel-line s2 shimmer"></div><div class="skel-line s3 shimmer"></div></div>
+    </div>
+
+    <!-- Empty -->
+    <div class="empty-state" id="emptyState" style="display:none">
+      <span>🔍</span><h3>No products found</h3>
+      <p>Try a different keyword or category</p>
+      <button onclick="resetFilter()">Reset Filter</button>
+    </div>
+
+    <div class="prod-grid" id="prodGrid"></div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ══════════════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-visual reveal">
+        <div class="av-main">
+          <span>🌾</span>
+          <p>Our Farm</p>
+        </div>
+        <div class="av-badge ab1"><span>🏆</span><div><b>Trusted</b><small>Since 2019</small></div></div>
+        <div class="av-badge ab2"><span>⭐</span><div><b>4.9 Rating</b><small>2,547 reviews</small></div></div>
+        <div class="av-badge ab3"><span>🌿</span><div><b>Organic</b><small>No pesticides</small></div></div>
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">🌾 About Us</span>
+        <h2>From Our Farm<br><em>to Your Table</em></h2>
+        <p><strong>Fresh Fruit Premium Store</strong> is a local UMKM dedicated to delivering the highest quality fresh fruits directly from Indonesian farmers. Since 2019, we've served over <strong>2,500 loyal customers</strong> across Malang Raya.</p>
+        <p>Every fruit is harvested at peak ripeness, hygienically packed with cold-chain tech, and delivered same-day — no middlemen, fresher quality, better price.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-circle-check"></i> Harvested fresh every morning from top farms</li>
+          <li><i class="fas fa-circle-check"></i> Hygienically packed with cold pack technology</li>
+          <li><i class="fas fa-circle-check"></i> Same day delivery across Malang Raya</li>
+          <li><i class="fas fa-circle-check"></i> Free delivery for orders above Rp 150.000</li>
+          <li><i class="fas fa-circle-check"></i> Full replacement guarantee if not fresh</li>
+        </ul>
+        <a href="#contact" class="btn-primary"><i class="fas fa-phone-alt"></i> Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══════════════════════════ -->
+<section class="section testi-section" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">💬 Customer Reviews</span>
+      <h2>What Our <em>Customers</em> Say</h2>
+      <p>Thousands of satisfied customers trust our quality every day</p>
+    </div>
+    <div class="testi-grid">
+      <div class="tcard reveal">
+        <div class="tcard-top"><div class="tav tv1">SR</div><div class="tname"><b>Sari Rahayu</b><span>Housewife · Malang</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★★ <span>5.0</span></div>
+        <p>"Apel Fuji-nya segar banget! Pesanan datang 2 jam, dikemas rapih dengan cold pack. Sudah 8 bulan langganan dan tidak pernah kecewa!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Apel Fuji Premium</div>
+      </div>
+      <div class="tcard tcard-feat reveal">
+        <div class="tfeat-label">⭐ Featured Review</div>
+        <div class="tcard-top"><div class="tav tv2">BS</div><div class="tname"><b>Budi Santoso</b><span>Chef · Kepanjen</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★★ <span>5.0</span></div>
+        <p>"As a chef I'm very selective about quality. This is the best fruit supplier I've found. Mango quality is always consistent — sweet and fresh every single week!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Mangga Harum Manis</div>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top"><div class="tav tv3">AP</div><div class="tname"><b>Anisa Putri</b><span>Home Baker · Batu</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★★ <span>5.0</span></div>
+        <p>"Strawberry Batu-nya beneran segar, merah matang sempurna. Cocok banget buat topping kue. My customers love it!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Strawberry Batu Malang</div>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top"><div class="tav tv4">DP</div><div class="tname"><b>Dimas P.</b><span>Event Organizer · Malang</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★½ <span>4.5</span></div>
+        <p>"Ordered fruits for a 200-person event — all arrived on time and fresh. Shine Muscat grapes were everyone's favourite. Great price-quality ratio!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Anggur Shine Muscat</div>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top"><div class="tav tv5">LM</div><div class="tname"><b>Linda M.</b><span>Mom · Singosari</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★★ <span>5.0</span></div>
+        <p>"My kids love the Shine Muscat grapes — seedless and incredibly sweet! Free delivery above Rp 150k is a great deal. 1 year and still ordering!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Anggur Shine Muscat</div>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-top"><div class="tav tv6">RK</div><div class="tname"><b>Rina Kusuma</b><span>Teacher · Lawang</span></div><i class="fas fa-circle-check tv-ok"></i></div>
+        <div class="tstars">★★★★★ <span>5.0</span></div>
+        <p>"Ordered for a family gathering — everything was beautiful and fresh. Fast WhatsApp response, very easy ordering process. Highly recommended!"</p>
+        <div class="tprod"><i class="fas fa-box"></i> Mixed Fruit Package</div>
+      </div>
+    </div>
+    <div class="testi-score reveal">
+      <span class="score-num">4.9</span>
+      <div><div class="tstars big">★★★★★</div><small>Based on 2,547 verified reviews</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT / ORDER ═══════════════════════ -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-info reveal">
+        <span class="eyebrow">📦 Place Your Order</span>
+        <h2>Order Fresh Fruits<br><em>Easy &amp; Fast</em></h2>
+        <p>Fill in the order form or contact us directly on WhatsApp. We process orders within minutes!</p>
+        <div class="contact-channels">
+          <a href="https://wa.me/6281227933596" target="_blank" rel="noopener" class="cc-item cc-wa">
+            <div class="cc-icon"><i class="fab fa-whatsapp"></i></div>
+            <div><b>WhatsApp</b><span>+62 812-2793-3596</span></div>
+            <i class="fas fa-arrow-right cc-arr"></i>
+          </a>
+          <div class="cc-item"><div class="cc-icon cc-loc"><i class="fas fa-location-dot"></i></div><div><b>Location</b><span>Jl. Buah Segar No. 12, Malang</span></div></div>
+          <div class="cc-item"><div class="cc-icon cc-time"><i class="fas fa-clock"></i></div><div><b>Hours</b><span>Mon–Sat, 06:00–20:00 WIB</span></div></div>
+          <div class="cc-item"><div class="cc-icon cc-ship"><i class="fas fa-truck"></i></div><div><b>Delivery</b><span>Malang Kota, Kab. Malang, Batu, Blitar</span></div></div>
+        </div>
+      </div>
+      <div class="form-card reveal">
+        <form id="orderForm" novalidate>
+          <div class="form-hdr">
+            <h3><i class="fas fa-clipboard-list"></i> Order Form</h3>
+            <p>Fields marked <span class="req">*</span> are required</p>
+          </div>
+          <div class="fg">
+            <label for="fName">Full Name <span class="req">*</span></label>
+            <div class="fi"><i class="fas fa-user"></i><input type="text" id="fName" name="nama" placeholder="Your full name"/></div>
+            <span class="ferr" id="errName"></span>
+          </div>
+          <div class="fg">
+            <label for="fPhone">WhatsApp Number <span class="req">*</span></label>
+            <div class="fi"><i class="fab fa-whatsapp"></i><input type="tel" id="fPhone" name="nohp" placeholder="e.g. 081234567890"/></div>
+            <span class="ferr" id="errPhone"></span>
+          </div>
+          <div class="fg">
+            <label for="fAddress">Delivery Address <span class="req">*</span></label>
+            <div class="fi fi-ta"><i class="fas fa-location-dot fi-top"></i><textarea id="fAddress" name="alamat" rows="2" placeholder="Full address including district and city"></textarea></div>
+            <span class="ferr" id="errAddress"></span>
+          </div>
+          <div class="fg-row">
+            <div class="fg">
+              <label for="fProduct">Product <span class="req">*</span></label>
+              <div class="fi"><i class="fas fa-basket-shopping"></i><select id="fProduct" name="produk"><option value="">-- Select Product --</option></select></div>
+              <span class="ferr" id="errProduct"></span>
+            </div>
+            <div class="fg">
+              <label for="fQty">Quantity (kg) <span class="req">*</span></label>
+              <div class="fi"><i class="fas fa-weight-hanging"></i><input type="number" id="fQty" name="jumlah" placeholder="Min 1" min="1"/></div>
+              <span class="ferr" id="errQty"></span>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="fNote">Additional Notes</label>
+            <div class="fi fi-ta"><i class="fas fa-note-sticky fi-top"></i><textarea id="fNote" name="catatan" rows="2" placeholder="Delivery time, ripeness preference, etc..."></textarea></div>
+          </div>
+          <div class="price-box" id="priceBox" style="display:none">
+            <span><i class="fas fa-calculator"></i> Estimated Total</span>
+            <b id="priceVal">Rp 0</b>
+          </div>
+          <button type="submit" class="btn-submit" id="btnSubmit">
+            <i class="fab fa-whatsapp"></i>
+            <span id="btnLabel">Send Order</span>
+            <span class="btn-spin" id="btnSpin" style="display:none"></span>
+          </button>
+          <p class="form-note"><i class="fas fa-lock"></i> Your data is safe and only used for order processing.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <a href="#home" class="logo"><span class="logo-icon">🍓</span><span class="logo-text">FreshFruit <strong>Premium</strong></span></a>
+          <p>Premium fresh fruits delivered directly from local Indonesian farmers. Quality and freshness guaranteed.</p>
+          <div class="f-socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/6281227933596" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Popular Products</h4>
+          <ul>
+            <li><a href="#products">Apel Fuji Premium</a></li>
+            <li><a href="#products">Mangga Harum Manis</a></li>
+            <li><a href="#products">Anggur Shine Muscat</a></li>
+            <li><a href="#products">Strawberry Batu</a></li>
+            <li><a href="#products">Jeruk Pontianak</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Contact</h4>
+          <ul class="f-contacts">
+            <li><i class="fas fa-location-dot"></i><span>Jl. Buah Segar No. 12, Malang 65111</span></li>
+            <li><i class="fab fa-whatsapp"></i><span>+62 812-2793-3596</span></li>
+            <li><i class="fas fa-envelope"></i><span>freshfruit.premium@gmail.com</span></li>
+            <li><i class="fas fa-clock"></i><span>Mon–Sat, 06:00–20:00 WIB</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2024 Fresh Fruit Premium Store. All rights reserved.</p>
+      <p>Made with ❤️ in Malang, East Java</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WA -->
+<a href="https://wa.me/6281227933596?text=Halo%20Fresh%20Fruit%20Premium!%20Saya%20mau%20order%20buah%20segar." class="wa-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tooltip">Chat WhatsApp</span>
+</a>
+
+<!-- Back to Top -->
+<button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="alert" aria-live="polite">
+  <span class="toast-ic" id="toastIc"></span>
+  <div class="toast-body"><b id="toastTitle"></b><p id="toastMsg"></p></div>
+  <button class="toast-x" id="toastX"><i class="fas fa-xmark"></i></button>
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal-panel" id="modalPanel">
+    <button class="modal-close" id="modalClose"><i class="fas fa-xmark"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
